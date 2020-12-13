@@ -4,7 +4,7 @@ The documentation for Pypexels can be found [here](https://pypexels.readthedocs.
 
 [this](https://github.com/a-mere-peasant/Draw_This_/blob/7fe9fcbedb4346f10af07a51f557617ce6a89448/pexels.py#L8)
 
-Change the `page` and `per_page` parameters in [this line](https://github.com/a-mere-peasant/Draw_This_/blob/7fe9fcbedb4346f10af07a51f557617ce6a89448/pexels.py#L10)if you want less or more images to pick one from.
+Change the `page` and `per_page` parameters in [this line](https://github.com/a-mere-peasant/Draw_This_/blob/7fe9fcbedb4346f10af07a51f557617ce6a89448/pexels.py#L10) if you want less or more images to pick one from.
 
 If there are no images for that word , a random photo from the curated list is chosen, again, you can change the `page` to choose from more than 10 pages, each page has only a single image, you can modify the code to work with more than one images and change the `per_page` accordingly . Look [here](https://github.com/a-mere-peasant/Draw_This_/blob/7fe9fcbedb4346f10af07a51f557617ce6a89448/pexels.py#L15)
 
