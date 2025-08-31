@@ -11,7 +11,3 @@ Using the tweepy wrapper for Twitter API and Pypexels for Pexels API.The followi
 Here is the link for how to use the keys.py file that you would have to create
 
 [keys](#)
-
-More about this wiki:
-
-![It ain't much, but it's honest work](https://i.kym-cdn.com/entries/icons/mobile/000/028/021/work.jpg)
